@@ -1,0 +1,6 @@
+2025-07-26 17:02:41.143 | INFO     | app.rag.milvus_rag:add_texts:50 - 插入 2 条文本块
+2025-07-26 17:11:43.448 | INFO     | app.rag.milvus_rag:drop_collection:69 - Collection architecture_milvus_knowledge 已删除
+2025-07-26 17:11:56.417 | INFO     | app.rag.milvus_rag:drop_collection:69 - Collection architecture_milvus_knowledge 已删除
+2025-07-26 17:12:42.935 | INFO     | app.rag.milvus_rag:add_texts:51 - 插入 2 条文本块
+2025-07-26 17:14:04.348 | INFO     | app.rag.milvus_rag:add_texts:51 - 插入 2 条文本块
+2025-07-26 17:14:26.415 | INFO     | app.rag.milvus_rag:add_texts:51 - 插入 2 条文本块

@@ -1,0 +1,39 @@
+2025-05-06 14:19:25.224 | ERROR    | app.llm:ask:125 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:19:26.226 | ERROR    | app.llm:ask:125 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:19:27.703 | ERROR    | app.llm:ask:125 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:19:30.749 | ERROR    | app.llm:ask:125 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:19:36.718 | ERROR    | app.llm:ask:125 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:19:45.435 | ERROR    | app.llm:ask:125 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:20:49.653 | ERROR    | app.llm:ask:125 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:20:50.665 | ERROR    | app.llm:ask:125 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:20:52.537 | ERROR    | app.llm:ask:125 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:20:53.715 | ERROR    | app.llm:ask:125 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:21:00.169 | ERROR    | app.llm:ask:125 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:21:02.427 | ERROR    | app.llm:ask:125 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:25:21.628 | ERROR    | app.llm:ask:125 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:25:23.238 | ERROR    | app.llm:ask:125 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:25:24.925 | ERROR    | app.llm:ask:125 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:25:26.541 | ERROR    | app.llm:ask:125 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:25:27.798 | ERROR    | app.llm:ask:126 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:25:28.810 | ERROR    | app.llm:ask:126 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:25:29.323 | ERROR    | app.llm:ask:125 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:25:30.615 | ERROR    | app.llm:ask:126 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:25:34.090 | ERROR    | app.llm:ask:126 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:25:41.167 | ERROR    | app.llm:ask:126 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:25:42.503 | ERROR    | app.llm:ask:125 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:25:56.494 | ERROR    | app.llm:ask:126 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:28:26.650 | ERROR    | app.llm:ask:126 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:30:38.414 | ERROR    | app.llm:ask:126 - Unexpected error in ask: Unsupported message type: <class 'tuple'>
+2025-05-06 14:32:27.180 | ERROR    | app.llm:ask:126 - Unexpected error in ask: Object of type set is not JSON serializable
+2025-05-06 14:32:51.827 | ERROR    | app.llm:ask:126 - Unexpected error in ask: Object of type set is not JSON serializable
+2025-05-06 14:32:52.837 | ERROR    | app.llm:ask:126 - Unexpected error in ask: Object of type set is not JSON serializable
+2025-05-06 14:32:54.625 | ERROR    | app.llm:ask:126 - Unexpected error in ask: Object of type set is not JSON serializable
+2025-05-06 14:32:57.835 | ERROR    | app.llm:ask:126 - Unexpected error in ask: Object of type set is not JSON serializable
+2025-05-06 14:33:00.942 | ERROR    | app.llm:ask:126 - Unexpected error in ask: Object of type set is not JSON serializable
+2025-05-06 14:33:14.409 | ERROR    | app.llm:ask:126 - Unexpected error in ask: Object of type set is not JSON serializable
+2025-05-06 14:34:46.158 | ERROR    | app.llm:ask:126 - Unexpected error in ask: 'ChatCompletion' object has no attribute 'choises'
+2025-05-06 14:34:51.302 | ERROR    | app.llm:ask:126 - Unexpected error in ask: 'ChatCompletion' object has no attribute 'choises'
+2025-05-06 14:34:57.093 | ERROR    | app.llm:ask:126 - Unexpected error in ask: 'ChatCompletion' object has no attribute 'choises'
+2025-05-06 14:35:04.698 | ERROR    | app.llm:ask:126 - Unexpected error in ask: 'ChatCompletion' object has no attribute 'choises'
+2025-05-06 14:35:16.137 | ERROR    | app.llm:ask:126 - Unexpected error in ask: 'ChatCompletion' object has no attribute 'choises'
+2025-05-06 14:35:22.781 | ERROR    | app.llm:ask:126 - Unexpected error in ask: 'ChatCompletion' object has no attribute 'choises'

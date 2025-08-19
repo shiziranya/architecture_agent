@@ -1,0 +1,10 @@
+# Global LLM configuration
+[llm]
+model = "deepseek-chat"
+base_url = "https://api.deepseek.com"
+api_key = "sk-c9a102d17f5f48e2bd58ee46805dea34"
+max_tokens = 4096
+temperature = 0.3
+
+
+

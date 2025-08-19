@@ -1,0 +1,1123 @@
+2025-05-10 22:22:53.073 | INFO     | app.agent.react:apply:49 - Executing step {self.current_step}/{self.max_steps}
+2025-05-10 22:22:57.733 | INFO     | app.agent.react:apply:49 - Executing step {self.current_step}/{self.max_steps}
+2025-05-10 22:23:52.982 | INFO     | app.agent.react:apply:49 - Executing step {self.current_step}/{self.max_steps}
+2025-05-10 22:27:09.145 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 22:27:14.141 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:27:14.141 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:27:14.142 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:27:14.142 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"query":"...'name': 'google_search'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:27:14.142 | INFO     | app.agent.react:apply:49 - Executing step 2/30
+2025-05-10 22:27:20.157 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:27:20.158 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:27:20.158 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:27:20.158 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"query":"...'name': 'google_search'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:27:20.158 | INFO     | app.agent.react:apply:49 - Executing step 3/30
+2025-05-10 22:27:24.831 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:27:24.831 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:27:24.831 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:27:24.831 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:27:24.832 | INFO     | app.agent.react:apply:49 - Executing step 4/30
+2025-05-10 22:27:28.858 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:27:28.859 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:27:28.859 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:27:28.860 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:27:28.860 | INFO     | app.agent.react:apply:49 - Executing step 5/30
+2025-05-10 22:27:33.894 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:27:33.895 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:27:33.895 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:27:33.895 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:27:33.896 | INFO     | app.agent.react:apply:49 - Executing step 6/30
+2025-05-10 22:27:30.161 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:27:30.161 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:27:30.162 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:27:30.162 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:27:30.163 | INFO     | app.agent.react:apply:49 - Executing step 7/30
+2025-05-10 22:27:35.639 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:27:35.640 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:27:35.640 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:27:35.641 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:27:35.641 | INFO     | app.agent.react:apply:49 - Executing step 8/30
+2025-05-10 22:27:41.051 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:27:41.051 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:27:41.052 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:27:41.052 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:27:41.052 | INFO     | app.agent.react:apply:49 - Executing step 9/30
+2025-05-10 22:27:45.668 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:27:45.669 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:27:45.669 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:27:45.669 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:27:45.669 | INFO     | app.agent.react:apply:49 - Executing step 10/30
+2025-05-10 22:27:53.326 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:27:53.327 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:27:53.327 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:27:53.328 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:27:53.329 | INFO     | app.agent.react:apply:49 - Executing step 11/30
+2025-05-10 22:27:58.955 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:27:58.956 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:27:58.957 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:27:58.958 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:27:58.959 | INFO     | app.agent.react:apply:49 - Executing step 12/30
+2025-05-10 22:28:03.684 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:28:03.684 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:28:03.684 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:28:03.684 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:28:03.685 | INFO     | app.agent.react:apply:49 - Executing step 13/30
+2025-05-10 22:28:08.889 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:28:08.890 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:28:08.891 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:28:08.891 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:28:08.891 | INFO     | app.agent.react:apply:49 - Executing step 14/30
+2025-05-10 22:28:13.817 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:28:13.818 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:28:13.818 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:28:13.818 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:28:13.819 | INFO     | app.agent.react:apply:49 - Executing step 15/30
+2025-05-10 22:28:18.440 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:28:18.440 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:28:18.441 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:28:18.441 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:28:18.441 | INFO     | app.agent.react:apply:49 - Executing step 16/30
+2025-05-10 22:28:23.329 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 22:28:30.929 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:28:30.930 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:28:30.930 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:28:30.931 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"query":"...'name': 'google_search'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:28:30.931 | INFO     | app.agent.react:apply:49 - Executing step 2/30
+2025-05-10 22:28:37.275 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:28:37.276 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:28:37.277 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:28:37.277 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"query":"...'name': 'google_search'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:28:37.277 | INFO     | app.agent.react:apply:49 - Executing step 3/30
+2025-05-10 22:28:41.736 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:28:41.736 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:28:41.737 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:28:41.737 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:28:41.738 | INFO     | app.agent.react:apply:49 - Executing step 4/30
+2025-05-10 22:28:46.427 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:28:46.427 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:28:46.428 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:28:46.428 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:28:46.428 | INFO     | app.agent.react:apply:49 - Executing step 5/30
+2025-05-10 22:28:49.673 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 22:28:52.379 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:28:52.379 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:28:52.380 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:28:52.381 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:28:52.381 | INFO     | app.agent.react:apply:49 - Executing step 6/30
+2025-05-10 22:28:56.899 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:28:56.900 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:28:56.900 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:28:56.900 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:28:56.901 | INFO     | app.agent.react:apply:49 - Executing step 7/30
+2025-05-10 22:29:01.419 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:29:01.420 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:29:01.420 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:29:01.420 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:29:01.420 | INFO     | app.agent.react:apply:49 - Executing step 8/30
+2025-05-10 22:29:07.904 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:29:07.905 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:29:07.905 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:29:07.905 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:29:07.906 | INFO     | app.agent.react:apply:49 - Executing step 9/30
+2025-05-10 22:29:12.807 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:29:12.808 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:29:12.808 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:29:12.808 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:29:12.808 | INFO     | app.agent.react:apply:49 - Executing step 10/30
+2025-05-10 22:29:17.396 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:29:17.397 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:29:17.397 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:29:17.398 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:29:17.399 | INFO     | app.agent.react:apply:49 - Executing step 11/30
+2025-05-10 22:29:22.549 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:29:22.550 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:29:22.550 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:29:22.550 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:29:22.550 | INFO     | app.agent.react:apply:49 - Executing step 12/30
+2025-05-10 22:29:26.645 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:29:26.646 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:29:26.647 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:29:26.648 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:29:26.649 | INFO     | app.agent.react:apply:49 - Executing step 13/30
+2025-05-10 22:29:31.788 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:29:31.788 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:29:31.789 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:29:31.789 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:29:31.790 | INFO     | app.agent.react:apply:49 - Executing step 14/30
+2025-05-10 22:29:36.989 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:29:36.990 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:29:36.990 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:29:36.991 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:29:36.991 | INFO     | app.agent.react:apply:49 - Executing step 15/30
+2025-05-10 22:29:42.087 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:29:42.087 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:29:42.087 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:29:42.088 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:29:42.088 | INFO     | app.agent.react:apply:49 - Executing step 16/30
+2025-05-10 22:29:46.600 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:29:46.601 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:29:46.601 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:29:46.602 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:29:46.602 | INFO     | app.agent.react:apply:49 - Executing step 17/30
+2025-05-10 22:29:54.844 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:29:54.844 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:29:54.845 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:29:54.845 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:29:54.846 | INFO     | app.agent.react:apply:49 - Executing step 18/30
+2025-05-10 22:29:59.348 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:29:59.348 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:29:59.349 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:29:59.349 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:29:59.350 | INFO     | app.agent.react:apply:49 - Executing step 19/30
+2025-05-10 22:30:05.926 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:30:05.927 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:30:05.928 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:30:05.929 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:30:05.930 | INFO     | app.agent.react:apply:49 - Executing step 20/30
+2025-05-10 22:30:12.658 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:30:12.658 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:30:12.658 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:30:12.658 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:30:12.659 | INFO     | app.agent.react:apply:49 - Executing step 21/30
+2025-05-10 22:30:18.419 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:30:18.420 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:30:18.421 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:30:18.421 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:30:18.421 | INFO     | app.agent.react:apply:49 - Executing step 22/30
+2025-05-10 22:30:23.307 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:30:23.308 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:30:23.308 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:30:23.308 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:30:23.309 | INFO     | app.agent.react:apply:49 - Executing step 23/30
+2025-05-10 22:30:31.795 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: Error encountered while processing1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:30:31.796 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 0 tools to use
+2025-05-10 22:30:31.796 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 'NoneType' object is not iterable
+2025-05-10 22:30:31.797 | INFO     | app.agent.react:apply:49 - Executing step 24/30
+2025-05-10 22:30:36.383 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:30:36.383 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:30:36.383 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:30:36.383 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:30:36.384 | INFO     | app.agent.react:apply:49 - Executing step 25/30
+2025-05-10 22:30:41.635 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:30:41.635 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:30:41.635 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:30:41.635 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:30:41.635 | INFO     | app.agent.react:apply:49 - Executing step 26/30
+2025-05-10 22:30:46.344 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:30:46.345 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:30:46.345 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:30:46.346 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:30:46.346 | INFO     | app.agent.react:apply:49 - Executing step 27/30
+2025-05-10 22:30:51.369 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:30:51.369 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:30:51.369 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:30:51.370 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:30:51.370 | INFO     | app.agent.react:apply:49 - Executing step 28/30
+2025-05-10 22:30:55.918 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:30:55.919 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:30:55.920 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:30:55.921 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:30:55.922 | INFO     | app.agent.react:apply:49 - Executing step 29/30
+2025-05-10 22:31:03.563 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: Error encountered while processing1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:31:03.563 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 0 tools to use
+2025-05-10 22:31:03.564 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 'NoneType' object is not iterable
+2025-05-10 22:31:03.564 | INFO     | app.agent.react:apply:49 - Executing step 30/30
+2025-05-10 22:31:08.544 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:31:08.544 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:31:08.544 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:31:08.544 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:31:09.467 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 22:31:09.478 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 22:31:14.286 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:31:14.286 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:31:14.286 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:31:14.359 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:31:14.359 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:31:14.359 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:31:14.359 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"query":"...'name': 'google_search'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:31:14.359 | INFO     | app.agent.react:apply:49 - Executing step 2/30
+2025-05-10 22:31:19.164 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:31:19.165 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:31:19.166 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:31:19.166 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"query":"...'name': 'google_search'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:31:19.167 | INFO     | app.agent.react:apply:49 - Executing step 3/30
+2025-05-10 22:31:24.130 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:31:24.130 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:31:24.130 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:31:24.130 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:31:24.132 | INFO     | app.agent.react:apply:49 - Executing step 4/30
+2025-05-10 22:31:29.400 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:31:29.400 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:31:29.400 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:31:29.402 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:31:29.402 | INFO     | app.agent.react:apply:49 - Executing step 5/30
+2025-05-10 22:31:34.954 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:31:34.955 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:31:34.955 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:31:34.956 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:31:34.957 | INFO     | app.agent.react:apply:49 - Executing step 6/30
+2025-05-10 22:31:39.620 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:31:39.621 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:31:39.621 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:31:39.621 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:31:39.622 | INFO     | app.agent.react:apply:49 - Executing step 7/30
+2025-05-10 22:31:45.531 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:31:45.531 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:31:45.532 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:31:45.532 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:31:45.532 | INFO     | app.agent.react:apply:49 - Executing step 8/30
+2025-05-10 22:31:50.227 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:31:50.227 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:31:50.228 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:31:50.228 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:31:50.228 | INFO     | app.agent.react:apply:49 - Executing step 9/30
+2025-05-10 22:31:50.339 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 22:31:54.879 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:31:54.880 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:31:54.881 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:31:54.881 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:31:54.881 | INFO     | app.agent.react:apply:49 - Executing step 10/30
+2025-05-10 22:31:55.038 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:31:55.038 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:31:55.038 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:31:59.786 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:31:59.786 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:31:59.786 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:31:59.786 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:31:59.786 | INFO     | app.agent.react:apply:49 - Executing step 11/30
+2025-05-10 22:32:04.894 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:32:04.895 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:32:04.895 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:32:04.896 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:32:04.896 | INFO     | app.agent.react:apply:49 - Executing step 12/30
+2025-05-10 22:32:09.194 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:32:09.195 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:32:09.195 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:32:09.196 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:32:09.197 | INFO     | app.agent.react:apply:49 - Executing step 13/30
+2025-05-10 22:32:13.454 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:32:13.454 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:32:13.454 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:32:13.454 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:32:13.455 | INFO     | app.agent.react:apply:49 - Executing step 14/30
+2025-05-10 22:32:20.438 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:32:20.438 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:32:20.438 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:32:20.439 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:32:20.439 | INFO     | app.agent.react:apply:49 - Executing step 15/30
+2025-05-10 22:32:27.146 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:32:27.146 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:32:27.147 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:32:27.147 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:32:27.148 | INFO     | app.agent.react:apply:49 - Executing step 16/30
+2025-05-10 22:32:31.626 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:32:31.627 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:32:31.627 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:32:31.627 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:32:31.627 | INFO     | app.agent.react:apply:49 - Executing step 17/30
+2025-05-10 22:32:36.378 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:32:36.378 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:32:36.379 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:32:36.379 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:32:36.379 | INFO     | app.agent.react:apply:49 - Executing step 18/30
+2025-05-10 22:32:41.510 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:32:41.510 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:32:41.510 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:32:41.512 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:32:41.512 | INFO     | app.agent.react:apply:49 - Executing step 19/30
+2025-05-10 22:32:46.166 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:32:46.167 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:32:46.167 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:32:46.167 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:32:46.167 | INFO     | app.agent.react:apply:49 - Executing step 20/30
+2025-05-10 22:32:52.798 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:32:52.798 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:32:52.798 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:32:52.798 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:32:52.799 | INFO     | app.agent.react:apply:49 - Executing step 21/30
+2025-05-10 22:32:57.350 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:32:57.351 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:32:57.351 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:32:57.351 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:32:57.352 | INFO     | app.agent.react:apply:49 - Executing step 22/30
+2025-05-10 22:33:05.673 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: Error encountered while processing1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:33:05.674 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 0 tools to use
+2025-05-10 22:33:05.674 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 'NoneType' object is not iterable
+2025-05-10 22:33:05.674 | INFO     | app.agent.react:apply:49 - Executing step 23/30
+2025-05-10 22:33:12.316 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:33:12.317 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:33:12.317 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:33:12.317 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:33:12.318 | INFO     | app.agent.react:apply:49 - Executing step 24/30
+2025-05-10 22:33:19.240 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:33:19.241 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:33:19.241 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:33:19.241 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:33:19.241 | INFO     | app.agent.react:apply:49 - Executing step 25/30
+2025-05-10 22:33:23.781 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:33:23.782 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:33:23.782 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:33:23.783 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:33:23.783 | INFO     | app.agent.react:apply:49 - Executing step 26/30
+2025-05-10 22:33:29.311 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:33:29.312 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:33:29.313 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:33:29.314 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:33:29.314 | INFO     | app.agent.react:apply:49 - Executing step 27/30
+2025-05-10 22:33:34.327 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:33:34.327 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:33:34.328 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:33:34.328 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:33:34.328 | INFO     | app.agent.react:apply:49 - Executing step 28/30
+2025-05-10 22:33:41.462 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:33:41.463 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:33:41.463 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:33:41.463 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:33:41.463 | INFO     | app.agent.react:apply:49 - Executing step 29/30
+2025-05-10 22:33:50.120 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: Error encountered while processing1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:33:50.120 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 0 tools to use
+2025-05-10 22:33:50.120 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 'NoneType' object is not iterable
+2025-05-10 22:33:50.120 | INFO     | app.agent.react:apply:49 - Executing step 30/30
+2025-05-10 22:33:53.225 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"query":"...'name': 'google_search'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:33:53.228 | INFO     | app.agent.react:apply:49 - Executing step 2/30
+2025-05-10 22:33:54.736 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:33:54.737 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:33:54.738 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:33:54.738 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:33:57.891 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:33:57.892 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:33:57.892 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:38:11.517 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"query":"...'name': 'google_search'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:38:11.520 | INFO     | app.agent.react:apply:49 - Executing step 3/30
+2025-05-10 22:38:15.916 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:38:15.916 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:38:15.916 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:38:23.396 | ERROR    | app.agent.toolcall:think:83 - toolcall_agent thinking process error: 1 validation error for Message
+tool_calls.0.function.argument
+  Field required [type=missing, input_value={'arguments': '{"status":...}', 'name': 'terminate'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing
+2025-05-10 22:38:23.396 | INFO     | app.agent.react:apply:49 - Executing step 4/30
+2025-05-10 22:38:27.890 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:38:27.891 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:38:27.891 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:42:39.839 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 22:42:47.417 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:42:47.418 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:42:47.418 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:42:47.418 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'google_search' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:42:47.418 | INFO     | app.agent.toolcall:act:107 - Funcion: google_search Result:Error: Tool 'google_search' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:42:47.419 | INFO     | app.agent.react:apply:49 - Executing step 2/30
+2025-05-10 22:42:52.109 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:42:52.109 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:42:52.110 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:42:52.110 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:42:52.111 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:42:52.111 | INFO     | app.agent.react:apply:49 - Executing step 3/30
+2025-05-10 22:42:57.230 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:42:57.230 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:42:57.231 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:42:57.231 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:42:57.232 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:42:57.232 | INFO     | app.agent.react:apply:49 - Executing step 4/30
+2025-05-10 22:43:03.681 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:43:03.682 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:43:03.682 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:43:03.682 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:03.684 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:03.684 | INFO     | app.agent.react:apply:49 - Executing step 5/30
+2025-05-10 22:43:08.175 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:43:08.175 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:43:08.176 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:43:08.176 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:08.177 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:08.177 | INFO     | app.agent.react:apply:49 - Executing step 6/30
+2025-05-10 22:43:12.890 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:43:12.890 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:43:12.890 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:43:12.890 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:12.890 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:12.890 | INFO     | app.agent.react:apply:49 - Executing step 7/30
+2025-05-10 22:43:18.015 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:43:18.016 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:43:18.016 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:43:18.017 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:18.017 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:18.018 | INFO     | app.agent.react:apply:49 - Executing step 8/30
+2025-05-10 22:43:25.045 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:43:25.046 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:43:25.046 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:43:25.046 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:25.047 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:25.047 | INFO     | app.agent.react:apply:49 - Executing step 9/30
+2025-05-10 22:43:29.373 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:43:29.373 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:43:29.374 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:43:29.374 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:29.374 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:29.374 | INFO     | app.agent.react:apply:49 - Executing step 10/30
+2025-05-10 22:43:31.072 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 22:43:33.915 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:43:33.916 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:43:33.916 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:43:33.917 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:33.917 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:33.917 | INFO     | app.agent.react:apply:49 - Executing step 11/30
+2025-05-10 22:43:36.836 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:43:36.836 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:43:36.836 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:43:39.434 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:43:39.434 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:43:39.435 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:43:39.435 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:39.436 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:39.436 | INFO     | app.agent.react:apply:49 - Executing step 12/30
+2025-05-10 22:43:45.014 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:43:45.015 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:43:45.016 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:43:45.016 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:45.017 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:45.018 | INFO     | app.agent.react:apply:49 - Executing step 13/30
+2025-05-10 22:43:50.006 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:43:50.006 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:43:50.006 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:43:50.006 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:50.006 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:50.006 | INFO     | app.agent.react:apply:49 - Executing step 14/30
+2025-05-10 22:43:54.156 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:43:54.157 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:43:54.157 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:43:54.157 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:54.158 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:54.158 | INFO     | app.agent.react:apply:49 - Executing step 15/30
+2025-05-10 22:43:59.249 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:43:59.250 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:43:59.250 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:43:59.251 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:59.251 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:43:59.252 | INFO     | app.agent.react:apply:49 - Executing step 16/30
+2025-05-10 22:44:05.656 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:44:05.657 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:44:05.657 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:44:05.657 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:44:05.657 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:44:05.657 | INFO     | app.agent.react:apply:49 - Executing step 17/30
+2025-05-10 22:44:10.337 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:44:10.338 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:44:10.338 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:44:10.338 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:44:10.338 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:44:10.338 | INFO     | app.agent.react:apply:49 - Executing step 18/30
+2025-05-10 22:44:47.406 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 22:44:52.504 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:44:52.504 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:44:52.504 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:44:52.505 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'google_search' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:44:52.505 | INFO     | app.agent.toolcall:act:107 - Funcion: google_search Result:Error: Tool 'google_search' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:44:52.505 | INFO     | app.agent.react:apply:49 - Executing step 2/30
+2025-05-10 22:44:57.205 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:44:57.205 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:44:57.205 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:44:57.206 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:44:57.206 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:44:57.206 | INFO     | app.agent.react:apply:49 - Executing step 3/30
+2025-05-10 22:45:00.554 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 22:45:05.442 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:45:05.442 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:45:05.443 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:45:05.443 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'google_search' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:05.443 | INFO     | app.agent.toolcall:act:107 - Funcion: google_search Result:Error: Tool 'google_search' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:05.443 | INFO     | app.agent.react:apply:49 - Executing step 2/30
+2025-05-10 22:45:09.811 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:45:09.813 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:45:09.813 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:45:09.814 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:09.814 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:09.815 | INFO     | app.agent.react:apply:49 - Executing step 3/30
+2025-05-10 22:45:14.023 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:45:14.024 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:45:14.024 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:45:14.025 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:14.025 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:14.025 | INFO     | app.agent.react:apply:49 - Executing step 4/30
+2025-05-10 22:45:18.584 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:45:18.584 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:45:18.585 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:45:18.585 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:18.585 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:18.586 | INFO     | app.agent.react:apply:49 - Executing step 5/30
+2025-05-10 22:45:23.044 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:45:23.044 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:45:23.045 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:45:23.045 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:23.045 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:23.046 | INFO     | app.agent.react:apply:49 - Executing step 6/30
+2025-05-10 22:45:27.557 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:45:27.558 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:45:27.558 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:45:27.559 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:27.559 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:27.560 | INFO     | app.agent.react:apply:49 - Executing step 7/30
+2025-05-10 22:45:33.861 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:45:33.862 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:45:33.863 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:45:33.863 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:33.864 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:33.864 | INFO     | app.agent.react:apply:49 - Executing step 8/30
+2025-05-10 22:45:38.875 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:45:38.875 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:45:38.876 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:45:38.876 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:38.877 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:38.877 | INFO     | app.agent.react:apply:49 - Executing step 9/30
+2025-05-10 22:45:44.159 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:45:44.159 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:45:44.160 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:45:44.160 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:44.160 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:44.160 | INFO     | app.agent.react:apply:49 - Executing step 10/30
+2025-05-10 22:45:50.212 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:45:50.212 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:45:50.212 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:45:50.213 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:50.213 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:50.213 | INFO     | app.agent.react:apply:49 - Executing step 11/30
+2025-05-10 22:45:57.093 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:45:57.093 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:45:57.093 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:45:57.094 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:57.094 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:45:57.095 | INFO     | app.agent.react:apply:49 - Executing step 12/30
+2025-05-10 22:46:01.502 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:46:01.502 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:46:01.502 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:46:01.502 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:46:01.502 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:46:01.502 | INFO     | app.agent.react:apply:49 - Executing step 13/30
+2025-05-10 22:46:06.709 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:46:06.709 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:46:06.709 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:46:06.710 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:46:06.710 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:46:06.710 | INFO     | app.agent.react:apply:49 - Executing step 14/30
+2025-05-10 22:46:11.755 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:46:11.755 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:46:11.756 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:46:11.756 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:46:11.756 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:46:11.757 | INFO     | app.agent.react:apply:49 - Executing step 15/30
+2025-05-10 22:46:18.692 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:46:18.693 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:46:18.694 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:46:18.694 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:46:18.695 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:46:18.695 | INFO     | app.agent.react:apply:49 - Executing step 16/30
+2025-05-10 22:46:24.201 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:46:24.201 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:46:24.202 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:46:24.202 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:46:24.202 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:46:24.203 | INFO     | app.agent.react:apply:49 - Executing step 17/30
+2025-05-10 22:46:30.854 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:46:30.855 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:46:30.856 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:46:30.857 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:46:30.857 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:46:30.858 | INFO     | app.agent.react:apply:49 - Executing step 18/30
+2025-05-10 22:46:36.720 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:46:36.720 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:46:36.720 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:46:36.720 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:46:36.722 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:46:36.722 | INFO     | app.agent.react:apply:49 - Executing step 19/30
+2025-05-10 22:46:44.316 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:46:44.317 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:46:44.317 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:46:44.318 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:46:44.318 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'Function' object has no attribute 'argument'
+2025-05-10 22:46:44.319 | INFO     | app.agent.react:apply:49 - Executing step 20/30
+2025-05-10 22:47:53.046 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 22:47:58.090 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:47:58.090 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:47:58.090 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:47:58.090 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'google_search' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:47:58.090 | INFO     | app.agent.toolcall:act:107 - Funcion: google_search Result:Error: Tool 'google_search' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:47:58.090 | INFO     | app.agent.react:apply:49 - Executing step 2/30
+2025-05-10 22:48:02.621 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:48:02.622 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:48:02.622 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:48:02.622 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:48:02.622 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:48:02.622 | INFO     | app.agent.react:apply:49 - Executing step 3/30
+2025-05-10 22:48:09.239 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:48:09.239 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:48:09.239 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:48:09.239 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:48:09.239 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:48:09.239 | INFO     | app.agent.react:apply:49 - Executing step 4/30
+2025-05-10 22:48:13.592 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:48:13.592 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:48:13.592 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:48:13.593 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:48:13.593 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:48:13.594 | INFO     | app.agent.react:apply:49 - Executing step 5/30
+2025-05-10 22:48:18.172 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:48:18.172 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:48:18.172 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:48:18.172 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:48:18.172 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:48:18.172 | INFO     | app.agent.react:apply:49 - Executing step 6/30
+2025-05-10 22:48:22.414 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:48:22.415 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:48:22.415 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:48:22.415 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:48:22.415 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:48:22.415 | INFO     | app.agent.react:apply:49 - Executing step 7/30
+2025-05-10 22:48:26.600 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:48:26.602 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:48:26.602 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:48:26.603 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:48:26.603 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:48:26.603 | INFO     | app.agent.react:apply:49 - Executing step 8/30
+2025-05-10 22:48:33.063 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 22:48:38.412 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:48:38.412 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:48:38.412 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:48:38.412 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'google_search' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:48:38.412 | INFO     | app.agent.toolcall:act:107 - Funcion: google_search Result:Error: Tool 'google_search' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:48:38.412 | INFO     | app.agent.react:apply:49 - Executing step 2/30
+2025-05-10 22:48:42.902 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:48:42.902 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:48:42.902 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:48:42.902 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:48:42.902 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:48:42.902 | INFO     | app.agent.react:apply:49 - Executing step 3/30
+2025-05-10 22:48:48.011 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 22:48:53.736 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:48:53.736 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:48:53.736 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:49:28.182 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'google_search' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:49:28.182 | INFO     | app.agent.toolcall:act:107 - Funcion: google_search Result:Error: Tool 'google_search' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:50:00.311 | INFO     | app.agent.react:apply:49 - Executing step 2/30
+2025-05-10 22:50:05.444 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:50:05.444 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:50:05.444 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:52:20.235 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 22:52:24.802 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:52:24.802 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:52:24.803 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:52:24.804 | INFO     | app.agent.toolcall:act:107 - Funcion: google_search Result:Observed output of cmd `google_search` executed:
+<coroutine object ToolCollection.execute at 0x000001F1A3A57540>
+2025-05-10 22:52:24.804 | INFO     | app.agent.react:apply:49 - Executing step 2/30
+2025-05-10 22:52:28.953 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:52:28.953 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:52:28.953 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:52:28.954 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 22:52:28.954 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+<coroutine object ToolCollection.execute at 0x000001F1A3A57540>
+2025-05-10 22:52:28.954 | INFO     | app.agent.react:apply:49 - Executing step 3/30
+2025-05-10 22:52:33.287 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:52:33.287 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:52:33.287 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:52:33.287 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 22:52:33.288 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+<coroutine object ToolCollection.execute at 0x000001F1A3A57540>
+2025-05-10 22:52:33.288 | INFO     | app.agent.react:apply:49 - Executing step 4/30
+2025-05-10 22:52:37.707 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:52:37.707 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:52:37.707 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:52:37.707 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 22:52:37.708 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+<coroutine object ToolCollection.execute at 0x000001F1A3A57A40>
+2025-05-10 22:52:37.708 | INFO     | app.agent.react:apply:49 - Executing step 5/30
+2025-05-10 22:52:42.044 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:52:42.044 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:52:42.045 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:52:42.045 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 22:52:42.045 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+<coroutine object ToolCollection.execute at 0x000001F1A3A57A40>
+2025-05-10 22:52:42.045 | INFO     | app.agent.react:apply:49 - Executing step 6/30
+2025-05-10 22:52:46.310 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:52:46.310 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:52:46.310 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:52:46.312 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 22:52:46.312 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+<coroutine object ToolCollection.execute at 0x000001F1A3A57A40>
+2025-05-10 22:52:46.313 | INFO     | app.agent.react:apply:49 - Executing step 7/30
+2025-05-10 22:53:47.155 | ERROR    | app.agent.toolcall:execute_call:145 - Tool 'terminate' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:53:47.156 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Error: Tool 'terminate' encountered a problem: 'str' object has no attribute 'read'
+2025-05-10 22:53:47.157 | INFO     | app.agent.react:apply:49 - Executing step 3/30
+2025-05-10 22:54:12.560 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 22:54:17.807 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:54:17.807 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:54:17.807 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:57:44.576 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 22:57:51.377 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:57:51.377 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:57:51.377 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:58:24.208 | INFO     | app.agent.toolcall:act:107 - Funcion: google_search Result:Observed output of cmd `google_search` executed:
+<coroutine object ToolCollection.execute at 0x00000282005AA240>
+2025-05-10 22:58:24.209 | INFO     | app.agent.react:apply:49 - Executing step 2/30
+2025-05-10 22:58:29.460 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:58:29.460 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:58:29.460 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:59:22.971 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 22:59:28.738 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:59:28.738 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:59:28.738 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 22:59:33.747 | INFO     | app.agent.toolcall:act:107 - Funcion: google_search Result:Observed output of cmd `google_search` executed:
+error:HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /search?q=2025%E5%B9%B45%E6%9C%8810%E6%97%A5%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94%E9%A2%84%E6%8A%A5&num=3&hl=en&start=0&safe=active (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001B775BFD220>, 'Connection to www.google.com timed out. (connect timeout=5)'))
+2025-05-10 22:59:33.748 | INFO     | app.agent.react:apply:49 - Executing step 2/30
+2025-05-10 22:59:38.046 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:59:38.046 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:59:38.046 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:59:38.046 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 22:59:38.046 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+The interaction has been completed with status: failure
+2025-05-10 22:59:38.046 | INFO     | app.agent.react:apply:49 - Executing step 3/30
+2025-05-10 22:59:42.103 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:59:42.103 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:59:42.104 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:59:42.104 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 22:59:42.105 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+The interaction has been completed with status: failure
+2025-05-10 22:59:42.105 | INFO     | app.agent.react:apply:49 - Executing step 4/30
+2025-05-10 22:59:48.935 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:59:48.935 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:59:48.935 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:59:48.935 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 22:59:48.935 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+The interaction has been completed with status: failure
+2025-05-10 22:59:48.936 | INFO     | app.agent.react:apply:49 - Executing step 5/30
+2025-05-10 22:59:55.205 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 22:59:55.205 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 22:59:55.206 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 22:59:55.206 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 22:59:55.206 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+The interaction has been completed with status: failure
+2025-05-10 22:59:55.207 | INFO     | app.agent.react:apply:49 - Executing step 6/30
+2025-05-10 23:00:01.041 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 23:00:01.041 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 23:00:01.042 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 23:00:01.042 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 23:00:01.043 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+The interaction has been completed with status: failure
+2025-05-10 23:00:01.043 | INFO     | app.agent.react:apply:49 - Executing step 7/30
+2025-05-10 23:00:46.671 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 23:00:51.897 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 23:00:51.897 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 23:00:51.897 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 23:00:53.234 | INFO     | app.agent.toolcall:act:107 - Funcion: google_search Result:Observed output of cmd `google_search` executed:
+['https://support.google.com/websearch/answer/13687874']
+2025-05-10 23:00:53.234 | INFO     | app.agent.react:apply:49 - Executing step 2/30
+2025-05-10 23:00:57.490 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 23:00:57.490 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 23:00:57.490 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 23:00:57.491 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 23:00:57.491 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+The interaction has been completed with status: failure
+2025-05-10 23:00:57.491 | INFO     | app.agent.react:apply:49 - Executing step 3/30
+2025-05-10 23:01:01.961 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 23:01:01.961 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 23:01:01.961 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 23:01:01.961 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 23:01:01.961 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+The interaction has been completed with status: failure
+2025-05-10 23:01:01.961 | INFO     | app.agent.react:apply:49 - Executing step 4/30
+2025-05-10 23:01:06.392 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 23:01:06.392 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 23:01:06.392 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 23:01:06.392 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 23:01:06.392 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+The interaction has been completed with status: failure
+2025-05-10 23:01:06.392 | INFO     | app.agent.react:apply:49 - Executing step 5/30
+2025-05-10 23:01:10.958 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 23:01:10.959 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 23:01:10.959 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 23:01:10.959 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 23:01:10.959 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+The interaction has been completed with status: failure
+2025-05-10 23:01:10.959 | INFO     | app.agent.react:apply:49 - Executing step 6/30
+2025-05-10 23:01:15.816 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 23:01:15.817 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 23:01:15.817 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 23:01:15.818 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 23:01:15.818 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+The interaction has been completed with status: failure
+2025-05-10 23:01:15.818 | INFO     | app.agent.react:apply:49 - Executing step 7/30
+2025-05-10 23:01:20.221 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 23:01:20.221 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 23:01:20.221 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 23:01:20.221 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 23:01:20.221 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+The interaction has been completed with status: failure
+2025-05-10 23:01:20.221 | INFO     | app.agent.react:apply:49 - Executing step 8/30
+2025-05-10 23:01:25.380 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 23:01:25.380 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 23:01:25.380 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 23:01:25.380 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 23:01:25.380 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+The interaction has been completed with status: failure
+2025-05-10 23:01:25.381 | INFO     | app.agent.react:apply:49 - Executing step 9/30
+2025-05-10 23:01:29.912 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 23:01:29.912 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 23:01:29.912 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 23:01:29.913 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 23:01:29.913 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+The interaction has been completed with status: failure
+2025-05-10 23:01:29.913 | INFO     | app.agent.react:apply:49 - Executing step 10/30
+2025-05-10 23:01:37.371 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 23:01:37.371 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 23:01:37.371 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 23:01:37.372 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 23:01:37.372 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+The interaction has been completed with status: failure
+2025-05-10 23:01:37.372 | INFO     | app.agent.react:apply:49 - Executing step 11/30
+2025-05-10 23:02:09.952 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 23:02:16.047 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 23:02:16.047 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 23:02:16.047 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
+2025-05-10 23:03:22.409 | INFO     | app.agent.toolcall:act:107 - Funcion: google_search Result:Observed output of cmd `google_search` executed:
+['https://support.google.com/websearch/answer/13687874']
+2025-05-10 23:03:22.411 | INFO     | app.agent.react:apply:49 - Executing step 2/30
+2025-05-10 23:03:27.252 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 23:03:27.252 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 23:03:27.252 | INFO     | app.agent.toolcall:think:55 - using tools:['terminate']
+2025-05-10 23:03:27.254 | INFO     | app.agent.toolcall:_handle_special_tool:153 - Special tool 'terminate' has completed the task
+2025-05-10 23:03:27.254 | INFO     | app.agent.toolcall:act:107 - Funcion: terminate Result:Observed output of cmd `terminate` executed:
+The interaction has been completed with status: failure
+2025-05-10 23:03:27.254 | INFO     | app.agent.react:apply:49 - Executing step 3/30
+2025-05-10 23:11:40.065 | INFO     | app.agent.react:apply:49 - Executing step 1/30
+2025-05-10 23:11:44.622 | INFO     | app.agent.toolcall:think:52 - toolcall_agent's thoughts: 
+2025-05-10 23:11:44.622 | INFO     | app.agent.toolcall:think:53 - toolcall_agent selected 1 tools to use
+2025-05-10 23:11:44.622 | INFO     | app.agent.toolcall:think:55 - using tools:['google_search']
